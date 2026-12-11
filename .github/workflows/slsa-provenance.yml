@@ -98,7 +98,7 @@ jobs:
   slsa:
     name: SLSA Level 3
     needs: [build]
-    uses: ByronWilliamsCPA/.github/.github/workflows/python-slsa.yml@main
+    uses: ByronWilliamsCPA/.github/.github/workflows/python-slsa.yml@ed8f9e5f729c9093656b2c618b070782b2bd6736 # main
     with:
       base64-subjects: ${{ needs.build.outputs.hashes }}
       upload-assets: true
