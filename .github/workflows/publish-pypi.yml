@@ -17,7 +17,7 @@ on:
 jobs:
   publish:
     name: Publish Package
-    uses: ByronWilliamsCPA/.github/.github/workflows/python-publish-pypi.yml@main
+    uses: ByronWilliamsCPA/.github/.github/workflows/python-publish-pypi.yml@3255dd25ba7a0dc875e5f0dbde1ec139d4a93daa # main
     with:
       python-version: '3.12'
       package-name: 'exercise-competition'
