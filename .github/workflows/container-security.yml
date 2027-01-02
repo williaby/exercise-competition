@@ -39,7 +39,7 @@ permissions:
 jobs:
   container-security:
     name: Container Security Scan
-    uses: ByronWilliamsCPA/.github/.github/workflows/python-container-security.yml@main
+    uses: ByronWilliamsCPA/.github/.github/workflows/python-container-security.yml@3255dd25ba7a0dc875e5f0dbde1ec139d4a93daa # main
     with:
       dockerfile-path: 'Dockerfile'
       build-context: '.'
